@@ -1,0 +1,8 @@
+# PiManager dependencies
+# Install on the Raspberry Pi inside a virtual environment:
+#   python3 -m venv venv
+#   source venv/bin/activate
+#   pip install -r requirements.txt
+
+discord.py>=2.3.2
+psutil>=5.9.0

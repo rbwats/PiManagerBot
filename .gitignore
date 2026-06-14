@@ -1,0 +1,7 @@
+# Secrets — never commit your real config
+config.json
+
+# Python
+venv/
+__pycache__/
+*.pyc

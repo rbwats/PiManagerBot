@@ -1,0 +1,20 @@
+{
+  "token": "PUT_YOUR_BOT_TOKEN_HERE",
+  "command_prefix": "!",
+  "owner_id": 000000000000000000,
+  "allowed_user_ids": [
+    111111111111111111,
+    222222222222222222
+  ],
+  "alert_channel_id": 000000000000000000,
+  "temp_warn_celsius": 70.0,
+  "temp_critical_celsius": 80.0,
+  "temp_check_seconds": 60,
+  "allowed_shell_commands": {
+    "df": "df -h",
+    "uptime": "uptime",
+    "updates": "apt list --upgradable 2>/dev/null",
+    "who": "who",
+    "dmesg": "dmesg | tail -n 20"
+  }
+}
