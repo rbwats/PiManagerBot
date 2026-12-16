@@ -1,0 +1,25 @@
+# PiManager configuration. Copy to config.toml and fill in.
+# config.toml contains your bot token: keep it private (it is git-ignored).
+
+# Discord bot token. Can instead be supplied via the DISCORD_TOKEN env var.
+token = ""
+
+# Your Discord user ID (always authorized), plus any other trusted users.
+owner_id = 0
+allowed_user_ids = []
+
+# Channel for temperature alerts. 0 disables alerts.
+alert_channel_id = 0
+
+[temperature]
+warn = 70.0          # °C
+critical = 80.0      # °C
+check_seconds = 60
+
+# Shell commands available through /run <name>. Only these can be run.
+[commands]
+df = "df -h"
+uptime = "uptime"
+updates = "apt list --upgradable 2>/dev/null"
+who = "who"
+dmesg = "dmesg | tail -n 20"

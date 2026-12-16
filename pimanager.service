@@ -1,0 +1,18 @@
+# systemd unit for PiManager. Adjust User= and the paths, then:
+#   sudo cp pimanager.service /etc/systemd/system/
+#   sudo systemctl enable --now pimanager
+[Unit]
+Description=PiManager Discord bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/PiManagerBot
+ExecStart=/home/pi/PiManagerBot/.venv/bin/python bot.py
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

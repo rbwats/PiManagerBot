@@ -1,7 +1,8 @@
-# Secrets — never commit your real config
+# Secrets: never commit your real config
+config.toml
 config.json
 
 # Python
+.venv/
 venv/
 __pycache__/
-*.pyc
